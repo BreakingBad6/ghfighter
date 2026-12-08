@@ -1,6 +1,6 @@
 # GHFighter
 
-一款基于 Python + PyQt（兼容 PyQt6 / PyQt5）打造的五字母英文猜词桌面游戏。内置 1,920 个精选答案词、音标与中文释义，支持自由畅玩与每日挑战，兼顾流畅动画与离线词典学习体验。
+一款基于 Python + PyQt 打造的五字母英文猜词桌面游戏。内置 1,920 个精选答案词、音标与中文释义，支持自由畅玩与每日挑战，兼顾流畅动画与离线词典学习体验。
 
 ---
 
@@ -110,6 +110,3 @@ pyinstaller --noconfirm --clean --onefile --windowed \
 
 ---
 
-## 开源协议
-
-本项目基于 [GNU General Public License v3.0 (GPL-3.0)](LICENSE) 开源（由于依赖 PyQt6 / PyQt5 开源版）。
